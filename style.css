@@ -4,3 +4,7 @@ body {
   text-align: center;
   font-family: Arial, sans-serif;
 }
+h3 {
+  color: blue;
+  font-size: 25px;
+}
